@@ -1,0 +1,149 @@
+﻿//int age = 21;
+
+// selection Statement Start 
+
+// if 
+//if (age >= 18)
+//{
+//      Console.WriteLine("Adult");
+//}
+
+//if else
+//if (num % 2 == 0)
+//{
+//    Console.WriteLine("Even Number ");
+//}
+//else
+//{
+//    Console.WriteLine("Odd number ");
+//}
+
+// If else Lader
+//int marks = 75;
+//if (marks >= 90)
+//{
+//    Console.WriteLine("A Gread ");
+//}
+//else if (marks >= 75)
+//{
+//    Console.WriteLine("B Gread ");
+//}
+//else if (marks >= 50)
+//{
+//    Console.WriteLine("C Gread ");
+//}
+//else if (marks >= 35)
+//{
+//    Console.WriteLine("D Gread ");
+//}
+//else
+//{
+//    Console.WriteLine("Fail");
+//}
+
+//Nested if else
+//bool isLC = true;
+//if (age  >= 18)
+//{
+//    if (isLC)
+//    {
+//        Console.WriteLine("You can Drive ");
+//    }
+//    else
+//    {
+//        Console.WriteLine("Need Licence");
+//    }
+//}
+//else
+//{
+//    Console.WriteLine("You under age");
+//}
+//Console.WriteLine();
+
+
+// Switch Statement
+Console.Write("Enter company(TCS, Infosys, Deloitte) :");
+string company = Console.ReadLine()?.Trim().ToLower() ?? "";
+//Console.WriteLine(" 1. TCS ");
+//Console.WriteLine(" 2. Infosys");
+//Console.WriteLine(" 3. Deloitte");
+
+Console.Write("Enter your Department: ");
+string Dpt = Console.ReadLine()?.Trim().ToLower() ?? "";
+
+Console.WriteLine();
+
+switch (company)
+{
+    case "tcs":
+        Console.WriteLine("Company: TCS");
+        switch (Dpt)
+        {
+            case "developer":
+                Console.WriteLine("Department: Developer ");
+                break;
+
+            case "marketing":
+                Console.WriteLine("Department: Marketing ");
+                break;
+
+            case "hr":
+                Console.WriteLine("Department: HR ");
+                break;
+
+            default:
+                Console.WriteLine("Department: Unknown ");
+                break;
+
+        }
+        break;
+
+    case "infosys":
+        Console.WriteLine("Company: Infosys");
+        switch (Dpt)
+        {
+            case "developer":
+                Console.WriteLine("Department: Developer ");
+                break;
+
+            case "marketing":
+                Console.WriteLine("Department: Marketing ");
+                break;
+
+            case "hr":
+                Console.WriteLine("Department: HR ");
+                break;
+
+            default:
+                Console.WriteLine("Department: Unknown ");
+                break;
+        }
+        break;
+
+    case "deloitte":
+        Console.WriteLine("Company: Deloitte");
+        switch (Dpt)
+        {
+            case "developer":
+                Console.WriteLine("Department: Developer ");
+                break;
+
+            case "marketing":
+                Console.WriteLine("Department: Marketing ");
+                break;
+
+            case "hr":
+                Console.WriteLine("Department: HR ");
+                break;
+
+            default:
+                Console.WriteLine("Department: Unknown ");
+                break;
+
+        }
+        break;
+
+    default:
+        Console.WriteLine("Unknown Company");
+        break;
+}

@@ -1,0 +1,16 @@
+F:\Learning_CSharp\basics of CSharp\Functions\bin\Debug\net10.0\Functions.exe
+F:\Learning_CSharp\basics of CSharp\Functions\bin\Debug\net10.0\Functions.deps.json
+F:\Learning_CSharp\basics of CSharp\Functions\bin\Debug\net10.0\Functions.runtimeconfig.json
+F:\Learning_CSharp\basics of CSharp\Functions\bin\Debug\net10.0\Functions.runtimeconfig.dev.json
+F:\Learning_CSharp\basics of CSharp\Functions\bin\Debug\net10.0\Functions.dll
+F:\Learning_CSharp\basics of CSharp\Functions\bin\Debug\net10.0\Functions.pdb
+F:\Learning_CSharp\basics of CSharp\Functions\obj\Debug\net10.0\Functions.GeneratedMSBuildEditorConfig.editorconfig
+F:\Learning_CSharp\basics of CSharp\Functions\obj\Debug\net10.0\Functions.AssemblyInfoInputs.cache
+F:\Learning_CSharp\basics of CSharp\Functions\obj\Debug\net10.0\Functions.AssemblyInfo.cs
+F:\Learning_CSharp\basics of CSharp\Functions\obj\Debug\net10.0\Functions.csproj.CoreCompileInputs.cache
+F:\Learning_CSharp\basics of CSharp\Functions\obj\Debug\net10.0\Functions.dll
+F:\Learning_CSharp\basics of CSharp\Functions\obj\Debug\net10.0\refint\Functions.dll
+F:\Learning_CSharp\basics of CSharp\Functions\obj\Debug\net10.0\Functions.pdb
+F:\Learning_CSharp\basics of CSharp\Functions\obj\Debug\net10.0\Functions.genruntimeconfig.cache
+F:\Learning_CSharp\basics of CSharp\Functions\obj\Debug\net10.0\ref\Functions.dll
+F:\Learning_CSharp\basics of CSharp\Functions\obj\Debug\net10.0\Functions.csproj.Up2Date
