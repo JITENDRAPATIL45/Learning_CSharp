@@ -67,3 +67,27 @@ for (int i = 1; i <= 10; i++)
 {
     Console.WriteLine(x + " * " + i + " = " + x * i);
 }
+
+
+//Task
+Console.WriteLine() ;
+int num = Convert.ToInt32(Console.ReadLine());
+if  (num % 2 == 0)
+{
+    if (num >= 2 && num <= 5)
+    {
+        Console.WriteLine("Wierd");
+    }
+    else if (num >= 6 && num <= 20)
+    {
+        Console.WriteLine("Not Wierd");
+    }
+    else if (num >= 20)
+    {
+        Console.WriteLine("Wierd");
+    }
+}
+else
+{
+    Console.WriteLine("Not Wierd");
+}

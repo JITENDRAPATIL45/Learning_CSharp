@@ -14,3 +14,20 @@ F:\Github project\Learning_CSharp\basics of CSharp\Control statement\obj\Debug\n
 F:\Github project\Learning_CSharp\basics of CSharp\Control statement\obj\Debug\net10.0\Control statement.genruntimeconfig.cache
 F:\Github project\Learning_CSharp\basics of CSharp\Control statement\obj\Debug\net10.0\ref\Control statement.dll
 F:\Github project\Learning_CSharp\basics of CSharp\Control statement\obj\Debug\net10.0\Control .719EA473.Up2Date
+F:\Learning_CSharp\basics of CSharp\Control statement\bin\Debug\net10.0\Control statement.exe
+F:\Learning_CSharp\basics of CSharp\Control statement\bin\Debug\net10.0\Control statement.deps.json
+F:\Learning_CSharp\basics of CSharp\Control statement\bin\Debug\net10.0\Control statement.runtimeconfig.json
+F:\Learning_CSharp\basics of CSharp\Control statement\bin\Debug\net10.0\Control statement.runtimeconfig.dev.json
+F:\Learning_CSharp\basics of CSharp\Control statement\bin\Debug\net10.0\Control statement.dll
+F:\Learning_CSharp\basics of CSharp\Control statement\bin\Debug\net10.0\Control statement.pdb
+F:\Learning_CSharp\basics of CSharp\Control statement\obj\Debug\net10.0\Control statement.GeneratedMSBuildEditorConfig.editorconfig
+F:\Learning_CSharp\basics of CSharp\Control statement\obj\Debug\net10.0\Control statement.AssemblyInfoInputs.cache
+F:\Learning_CSharp\basics of CSharp\Control statement\obj\Debug\net10.0\Control statement.AssemblyInfo.cs
+F:\Learning_CSharp\basics of CSharp\Control statement\obj\Debug\net10.0\Control statement.csproj.CoreCompileInputs.cache
+F:\Learning_CSharp\basics of CSharp\Control statement\obj\Debug\net10.0\Control statement.sourcelink.json
+F:\Learning_CSharp\basics of CSharp\Control statement\obj\Debug\net10.0\Control statement.dll
+F:\Learning_CSharp\basics of CSharp\Control statement\obj\Debug\net10.0\refint\Control statement.dll
+F:\Learning_CSharp\basics of CSharp\Control statement\obj\Debug\net10.0\Control statement.pdb
+F:\Learning_CSharp\basics of CSharp\Control statement\obj\Debug\net10.0\Control statement.genruntimeconfig.cache
+F:\Learning_CSharp\basics of CSharp\Control statement\obj\Debug\net10.0\ref\Control statement.dll
+F:\Learning_CSharp\basics of CSharp\Control statement\obj\Debug\net10.0\Control .719EA473.Up2Date

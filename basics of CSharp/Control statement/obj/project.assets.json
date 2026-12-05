@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "F:\\Github project\\Learning_CSharp\\basics of CSharp\\Control statement\\Control statement.csproj",
+      "projectUniqueName": "F:\\Learning_CSharp\\basics of CSharp\\Control statement\\Control statement.csproj",
       "projectName": "Control statement",
-      "projectPath": "F:\\Github project\\Learning_CSharp\\basics of CSharp\\Control statement\\Control statement.csproj",
+      "projectPath": "F:\\Learning_CSharp\\basics of CSharp\\Control statement\\Control statement.csproj",
       "packagesPath": "C:\\Users\\Jitendra\\.nuget\\packages\\",
-      "outputPath": "F:\\Github project\\Learning_CSharp\\basics of CSharp\\Control statement\\obj\\",
+      "outputPath": "F:\\Learning_CSharp\\basics of CSharp\\Control statement\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
