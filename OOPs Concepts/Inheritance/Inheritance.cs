@@ -6,6 +6,7 @@ using System.Text;
 //base class
 public class Account
 {
+
     public String AccountHolder { get; set; }
     public decimal Balance { get; set; }
     public void Deposit(decimal amount)

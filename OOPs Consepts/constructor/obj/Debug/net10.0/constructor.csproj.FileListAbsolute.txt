@@ -1,0 +1,17 @@
+F:\Learning_CSharp\OOPs Consepts\constructor\bin\Debug\net10.0\constructor.exe
+F:\Learning_CSharp\OOPs Consepts\constructor\bin\Debug\net10.0\constructor.deps.json
+F:\Learning_CSharp\OOPs Consepts\constructor\bin\Debug\net10.0\constructor.runtimeconfig.json
+F:\Learning_CSharp\OOPs Consepts\constructor\bin\Debug\net10.0\constructor.runtimeconfig.dev.json
+F:\Learning_CSharp\OOPs Consepts\constructor\bin\Debug\net10.0\constructor.dll
+F:\Learning_CSharp\OOPs Consepts\constructor\bin\Debug\net10.0\constructor.pdb
+F:\Learning_CSharp\OOPs Consepts\constructor\obj\Debug\net10.0\constructor.GeneratedMSBuildEditorConfig.editorconfig
+F:\Learning_CSharp\OOPs Consepts\constructor\obj\Debug\net10.0\constructor.AssemblyInfoInputs.cache
+F:\Learning_CSharp\OOPs Consepts\constructor\obj\Debug\net10.0\constructor.AssemblyInfo.cs
+F:\Learning_CSharp\OOPs Consepts\constructor\obj\Debug\net10.0\constructor.csproj.CoreCompileInputs.cache
+F:\Learning_CSharp\OOPs Consepts\constructor\obj\Debug\net10.0\constructor.sourcelink.json
+F:\Learning_CSharp\OOPs Consepts\constructor\obj\Debug\net10.0\constructor.dll
+F:\Learning_CSharp\OOPs Consepts\constructor\obj\Debug\net10.0\refint\constructor.dll
+F:\Learning_CSharp\OOPs Consepts\constructor\obj\Debug\net10.0\constructor.pdb
+F:\Learning_CSharp\OOPs Consepts\constructor\obj\Debug\net10.0\constructor.genruntimeconfig.cache
+F:\Learning_CSharp\OOPs Consepts\constructor\obj\Debug\net10.0\ref\constructor.dll
+F:\Learning_CSharp\OOPs Consepts\constructor\obj\Debug\net10.0\construc.D9938B0A.Up2Date
