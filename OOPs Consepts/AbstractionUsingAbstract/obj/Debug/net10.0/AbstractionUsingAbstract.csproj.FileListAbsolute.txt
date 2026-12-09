@@ -1,0 +1,17 @@
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\obj\Debug\net10.0\AbstractionUsingAbstract.GeneratedMSBuildEditorConfig.editorconfig
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\obj\Debug\net10.0\AbstractionUsingAbstract.AssemblyInfoInputs.cache
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\obj\Debug\net10.0\AbstractionUsingAbstract.AssemblyInfo.cs
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\obj\Debug\net10.0\AbstractionUsingAbstract.csproj.CoreCompileInputs.cache
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\obj\Debug\net10.0\AbstractionUsingAbstract.sourcelink.json
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\bin\Debug\net10.0\AbstractionUsingAbstract.exe
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\bin\Debug\net10.0\AbstractionUsingAbstract.deps.json
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\bin\Debug\net10.0\AbstractionUsingAbstract.runtimeconfig.json
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\bin\Debug\net10.0\AbstractionUsingAbstract.runtimeconfig.dev.json
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\bin\Debug\net10.0\AbstractionUsingAbstract.dll
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\bin\Debug\net10.0\AbstractionUsingAbstract.pdb
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\obj\Debug\net10.0\AbstractionUsingAbstract.dll
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\obj\Debug\net10.0\refint\AbstractionUsingAbstract.dll
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\obj\Debug\net10.0\AbstractionUsingAbstract.pdb
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\obj\Debug\net10.0\AbstractionUsingAbstract.genruntimeconfig.cache
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\obj\Debug\net10.0\ref\AbstractionUsingAbstract.dll
+F:\Learning_CSharp\OOPs Consepts\AbstractionUsingAbstract\obj\Debug\net10.0\Abstract.BA330B24.Up2Date
