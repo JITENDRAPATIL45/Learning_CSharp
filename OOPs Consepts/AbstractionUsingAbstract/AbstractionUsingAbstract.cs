@@ -10,6 +10,7 @@ namespace AbstractionUsingAbstract
         abstract public void ProcessPayment(decimal amount);
         abstract public void Receipt();
 
+        
     }
 
     public class cardPayment : Payment
@@ -23,7 +24,7 @@ namespace AbstractionUsingAbstract
 
         public override void ProcessPayment(decimal amount)
         {
-            Console.WriteLine($"Payment is done of {amount}, with card {cardNumber}");
+            Console.WriteLine($"Payment of {amount} is done, with card {cardNumber}");
         }
         public override void Receipt()
         {
@@ -42,7 +43,7 @@ namespace AbstractionUsingAbstract
 
         public override void ProcessPayment(decimal amount)
         {
-            Console.WriteLine($"Payment is done of {amount}, with UPI ID {UPIId}");
+            Console.WriteLine($"Payment of {amount} is done, with UPI ID {UPIId}");
         }
         public override void Receipt()
         {
@@ -61,7 +62,7 @@ namespace AbstractionUsingAbstract
 
         public override void ProcessPayment(decimal amount)
         {
-            Console.WriteLine($"Payment is done of {amount}, with User ID {UserID}");
+            Console.WriteLine($"Payment of {amount} is done, with User ID {UserID}");
         }
         public override void Receipt()
         {
@@ -98,26 +99,25 @@ namespace AbstractionUsingAbstract
             Console.Write("Enter Payment Amount:");
             decimal amount = decimal.Parse(Console.ReadLine() ?? "0");
             Payment payment;
-
-
+            Console.WriteLine();
 
             switch (choice)
             {
                 case 1:
                     Console.Write("Enter Card Number:");
-                    string cardNumber = Console.ReadLine();
+                    string cardNumber = Console.ReadLine() ?? "0";
                     payment = new cardPayment(cardNumber);
                     break;
 
                 case 2:
                     Console.Write("Enter UPI ID:");
-                    string UPIId = Console.ReadLine();
+                    string UPIId = Console.ReadLine() ?? "0";
                     payment = new UPIPayment(UPIId);
                     break;
 
                 case 3:
                     Console.Write("Enter User ID:");
-                    string UserID = Console.ReadLine();
+                    string UserID = Console.ReadLine() ?? "0";
                     payment = new NetBanking(UserID);
                     break;
 

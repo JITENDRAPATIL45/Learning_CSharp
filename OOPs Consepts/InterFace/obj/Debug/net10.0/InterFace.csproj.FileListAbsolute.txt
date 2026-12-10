@@ -1,0 +1,17 @@
+F:\Learning_CSharp\OOPs Consepts\InterFace\bin\Debug\net10.0\InterFace.exe
+F:\Learning_CSharp\OOPs Consepts\InterFace\bin\Debug\net10.0\InterFace.deps.json
+F:\Learning_CSharp\OOPs Consepts\InterFace\bin\Debug\net10.0\InterFace.runtimeconfig.json
+F:\Learning_CSharp\OOPs Consepts\InterFace\bin\Debug\net10.0\InterFace.runtimeconfig.dev.json
+F:\Learning_CSharp\OOPs Consepts\InterFace\bin\Debug\net10.0\InterFace.dll
+F:\Learning_CSharp\OOPs Consepts\InterFace\bin\Debug\net10.0\InterFace.pdb
+F:\Learning_CSharp\OOPs Consepts\InterFace\obj\Debug\net10.0\InterFace.GeneratedMSBuildEditorConfig.editorconfig
+F:\Learning_CSharp\OOPs Consepts\InterFace\obj\Debug\net10.0\InterFace.AssemblyInfoInputs.cache
+F:\Learning_CSharp\OOPs Consepts\InterFace\obj\Debug\net10.0\InterFace.AssemblyInfo.cs
+F:\Learning_CSharp\OOPs Consepts\InterFace\obj\Debug\net10.0\InterFace.csproj.CoreCompileInputs.cache
+F:\Learning_CSharp\OOPs Consepts\InterFace\obj\Debug\net10.0\InterFace.sourcelink.json
+F:\Learning_CSharp\OOPs Consepts\InterFace\obj\Debug\net10.0\InterFace.dll
+F:\Learning_CSharp\OOPs Consepts\InterFace\obj\Debug\net10.0\refint\InterFace.dll
+F:\Learning_CSharp\OOPs Consepts\InterFace\obj\Debug\net10.0\InterFace.pdb
+F:\Learning_CSharp\OOPs Consepts\InterFace\obj\Debug\net10.0\InterFace.genruntimeconfig.cache
+F:\Learning_CSharp\OOPs Consepts\InterFace\obj\Debug\net10.0\ref\InterFace.dll
+F:\Learning_CSharp\OOPs Consepts\InterFace\obj\Debug\net10.0\InterFace.csproj.Up2Date
