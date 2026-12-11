@@ -43,13 +43,17 @@ namespace constructor
 
         public person()
         {
-            Console.WriteLine("Default Constructor Called");
+            Console.WriteLine("-------------------------------------------------------------------");
+            Console.WriteLine("Parent Default Constructor Called");
+            Console.WriteLine("-------------------------------------------------------------------");
         }
 
         public person(string name) : this()
         {
+            Console.WriteLine("-------------------------------------------------------------------");
             this.name = name;
-            Console.WriteLine("Parameterized Constructor Called");
+            Console.WriteLine("Parent Parameterized Constructor Called");
+            Console.WriteLine("-------------------------------------------------------------------");
         }
     }
 
@@ -58,8 +62,10 @@ namespace constructor
         public decimal Salary;
         public person1(string name, decimal Salary) : base(name)
         {
+            Console.WriteLine("-------------------------------------------------------------------");
             this.Salary = Salary;
             Console.WriteLine("Child class Constructor Called");
+            Console.WriteLine("-------------------------------------------------------------------");
         }
         public void Display()
         {
@@ -79,7 +85,18 @@ namespace constructor
             //p2.Display(); 
             //p3.Display();
 
-            person1 p1 = new person1("Jitendra", 10000);
+            Console.WriteLine("Constructor Chaining Example : ");
+            Console.WriteLine("=====================================================================");
+            Console.WriteLine();
+
+            Console.Write("Enter Employee Name : ");
+            string name = Console.ReadLine() ?? "";
+            Console.Write("Enter Salary : ");
+            decimal salary = decimal.Parse(Console.ReadLine() ?? "0");
+
+
+
+            person1 p1 = new person1(name, salary);
             p1.Display();
 
         }

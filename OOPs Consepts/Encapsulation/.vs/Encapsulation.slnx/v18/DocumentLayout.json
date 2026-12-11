@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "F:\\Learning_CSharp\\OOPs Consepts\\Encapsulation\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{858B87CB-850C-4073-BC07-CC796058689C}|Encapsulation.csproj|f:\\learning_csharp\\oops consepts\\encapsulation\\encapsulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{858B87CB-850C-4073-BC07-CC796058689C}|Encapsulation.csproj|solutionrelative:encapsulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7078F904-1877-C3D2-36A4-8B1B3B92AC52}|Encapsulation.csproj|f:\\learning_csharp\\oops consepts\\encapsulation\\encapsulationexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7078F904-1877-C3D2-36A4-8B1B3B92AC52}|Encapsulation.csproj|solutionrelative:encapsulationexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{858B87CB-850C-4073-BC07-CC796058689C}|Encapsulation.csproj|f:\\learning_csharp\\oops consepts\\encapsulation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{858B87CB-850C-4073-BC07-CC796058689C}|Encapsulation.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7078F904-1877-C3D2-36A4-8B1B3B92AC52}|Encapsulation.csproj|f:\\learning_csharp\\oops consepts\\encapsulation\\encapsulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7078F904-1877-C3D2-36A4-8B1B3B92AC52}|Encapsulation.csproj|solutionrelative:encapsulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7078F904-1877-C3D2-36A4-8B1B3B92AC52}|Encapsulation.csproj|f:\\learning_csharp\\oops consepts\\encapsulation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7078F904-1877-C3D2-36A4-8B1B3B92AC52}|Encapsulation.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,12 +27,26 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "EncapsulationExample.cs",
+              "DocumentMoniker": "F:\\Learning_CSharp\\OOPs Consepts\\Encapsulation\\EncapsulationExample.cs",
+              "RelativeDocumentMoniker": "EncapsulationExample.cs",
+              "ToolTip": "F:\\Learning_CSharp\\OOPs Consepts\\Encapsulation\\EncapsulationExample.cs",
+              "RelativeToolTip": "EncapsulationExample.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:27:07.846Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Encapsulation.cs",
               "DocumentMoniker": "F:\\Learning_CSharp\\OOPs Consepts\\Encapsulation\\Encapsulation.cs",
               "RelativeDocumentMoniker": "Encapsulation.cs",
               "ToolTip": "F:\\Learning_CSharp\\OOPs Consepts\\Encapsulation\\Encapsulation.cs",
               "RelativeToolTip": "Encapsulation.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAAwC0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA4wC0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-11T09:04:02.178Z",
               "EditorCaption": "",
@@ -36,7 +54,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\Learning_CSharp\\OOPs Consepts\\Encapsulation\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -45,7 +63,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-11T08:49:25.957Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
