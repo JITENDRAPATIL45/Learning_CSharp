@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "F:\\Learning_CSharp\\OOPs Consepts\\InterFace\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FA899164-4E10-4254-9040-7B6FB3552C8E}|InterFace.csproj|f:\\learning_csharp\\oops consepts\\interface\\abstractionusinginterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FA899164-4E10-4254-9040-7B6FB3552C8E}|InterFace.csproj|solutionrelative:abstractionusinginterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EB895ACA-1A3F-9D5F-662E-D89BAEBCCA87}|InterFace.csproj|f:\\learning_csharp\\oops consepts\\interface\\interfaceexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB895ACA-1A3F-9D5F-662E-D89BAEBCCA87}|InterFace.csproj|solutionrelative:interfaceexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FA899164-4E10-4254-9040-7B6FB3552C8E}|InterFace.csproj|f:\\learning_csharp\\oops consepts\\interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FA899164-4E10-4254-9040-7B6FB3552C8E}|InterFace.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EB895ACA-1A3F-9D5F-662E-D89BAEBCCA87}|InterFace.csproj|f:\\learning_csharp\\oops consepts\\interface\\interface.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{EB895ACA-1A3F-9D5F-662E-D89BAEBCCA87}|InterFace.csproj|solutionrelative:interface.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB895ACA-1A3F-9D5F-662E-D89BAEBCCA87}|InterFace.csproj|f:\\learning_csharp\\oops consepts\\interface\\abstractionusinginterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB895ACA-1A3F-9D5F-662E-D89BAEBCCA87}|InterFace.csproj|solutionrelative:abstractionusinginterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB895ACA-1A3F-9D5F-662E-D89BAEBCCA87}|InterFace.csproj|f:\\learning_csharp\\oops consepts\\interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB895ACA-1A3F-9D5F-662E-D89BAEBCCA87}|InterFace.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,17 +26,44 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InterFace",
+              "DocumentMoniker": "F:\\Learning_CSharp\\OOPs Consepts\\InterFace\\InterFace.csproj",
+              "RelativeDocumentMoniker": "InterFace.csproj",
+              "ToolTip": "F:\\Learning_CSharp\\OOPs Consepts\\InterFace\\InterFace.csproj",
+              "RelativeToolTip": "InterFace.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-10T14:20:22.881Z",
+              "EditorCaption": "",
+              "OwnerCaption": "InterFace"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "interfaceExample.cs",
+              "DocumentMoniker": "F:\\Learning_CSharp\\OOPs Consepts\\InterFace\\interfaceExample.cs",
+              "RelativeDocumentMoniker": "interfaceExample.cs",
+              "ToolTip": "F:\\Learning_CSharp\\OOPs Consepts\\InterFace\\interfaceExample.cs*",
+              "RelativeToolTip": "interfaceExample.cs*",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAIwGQAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T14:01:11.038Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "AbstractionUsingInterface.cs",
               "DocumentMoniker": "F:\\Learning_CSharp\\OOPs Consepts\\InterFace\\AbstractionUsingInterface.cs",
               "RelativeDocumentMoniker": "AbstractionUsingInterface.cs",
               "ToolTip": "F:\\Learning_CSharp\\OOPs Consepts\\InterFace\\AbstractionUsingInterface.cs",
               "RelativeToolTip": "AbstractionUsingInterface.cs",
-              "ViewState": "AgIAADYAAAAAAAAAAAAuwEYAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAADYAAAAAAAAAAAAuwEQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T09:24:55.104Z",
               "EditorCaption": "",
@@ -36,7 +71,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\Learning_CSharp\\OOPs Consepts\\InterFace\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -45,7 +80,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T09:23:43.917Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]

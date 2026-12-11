@@ -1,0 +1,17 @@
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\bin\Debug\net10.0\Encapsulation.exe
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\bin\Debug\net10.0\Encapsulation.deps.json
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\bin\Debug\net10.0\Encapsulation.runtimeconfig.json
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\bin\Debug\net10.0\Encapsulation.runtimeconfig.dev.json
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\bin\Debug\net10.0\Encapsulation.dll
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\bin\Debug\net10.0\Encapsulation.pdb
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\obj\Debug\net10.0\Encapsulation.GeneratedMSBuildEditorConfig.editorconfig
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\obj\Debug\net10.0\Encapsulation.AssemblyInfoInputs.cache
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\obj\Debug\net10.0\Encapsulation.AssemblyInfo.cs
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\obj\Debug\net10.0\Encapsulation.csproj.CoreCompileInputs.cache
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\obj\Debug\net10.0\Encapsulation.sourcelink.json
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\obj\Debug\net10.0\Encapsulation.dll
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\obj\Debug\net10.0\refint\Encapsulation.dll
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\obj\Debug\net10.0\Encapsulation.pdb
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\obj\Debug\net10.0\Encapsulation.genruntimeconfig.cache
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\obj\Debug\net10.0\ref\Encapsulation.dll
+F:\Learning_CSharp\OOPs Consepts\Encapsulation\obj\Debug\net10.0\Encapsul.65C64022.Up2Date
