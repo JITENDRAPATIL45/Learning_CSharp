@@ -49,7 +49,6 @@ public class SavingsAccount : Account
     }
 }
 
-
 //multilevel inheritance:
 
 //Derived from Derived Class
