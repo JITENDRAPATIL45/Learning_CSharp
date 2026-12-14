@@ -28,7 +28,6 @@ namespace CompileTimePolymorphism
         }
 
     }
-
     internal class CompileTimePolymorphism
     {
         public static void Main(string[] args)
