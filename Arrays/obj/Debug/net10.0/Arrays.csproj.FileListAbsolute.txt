@@ -1,0 +1,17 @@
+F:\Learning_CSharp\OOPs Consepts\Arrays\bin\Debug\net10.0\Arrays.exe
+F:\Learning_CSharp\OOPs Consepts\Arrays\bin\Debug\net10.0\Arrays.deps.json
+F:\Learning_CSharp\OOPs Consepts\Arrays\bin\Debug\net10.0\Arrays.runtimeconfig.json
+F:\Learning_CSharp\OOPs Consepts\Arrays\bin\Debug\net10.0\Arrays.runtimeconfig.dev.json
+F:\Learning_CSharp\OOPs Consepts\Arrays\bin\Debug\net10.0\Arrays.dll
+F:\Learning_CSharp\OOPs Consepts\Arrays\bin\Debug\net10.0\Arrays.pdb
+F:\Learning_CSharp\OOPs Consepts\Arrays\obj\Debug\net10.0\Arrays.GeneratedMSBuildEditorConfig.editorconfig
+F:\Learning_CSharp\OOPs Consepts\Arrays\obj\Debug\net10.0\Arrays.AssemblyInfoInputs.cache
+F:\Learning_CSharp\OOPs Consepts\Arrays\obj\Debug\net10.0\Arrays.AssemblyInfo.cs
+F:\Learning_CSharp\OOPs Consepts\Arrays\obj\Debug\net10.0\Arrays.csproj.CoreCompileInputs.cache
+F:\Learning_CSharp\OOPs Consepts\Arrays\obj\Debug\net10.0\Arrays.sourcelink.json
+F:\Learning_CSharp\OOPs Consepts\Arrays\obj\Debug\net10.0\Arrays.dll
+F:\Learning_CSharp\OOPs Consepts\Arrays\obj\Debug\net10.0\refint\Arrays.dll
+F:\Learning_CSharp\OOPs Consepts\Arrays\obj\Debug\net10.0\Arrays.pdb
+F:\Learning_CSharp\OOPs Consepts\Arrays\obj\Debug\net10.0\Arrays.genruntimeconfig.cache
+F:\Learning_CSharp\OOPs Consepts\Arrays\obj\Debug\net10.0\ref\Arrays.dll
+F:\Learning_CSharp\OOPs Consepts\Arrays\obj\Debug\net10.0\Arrays.csproj.Up2Date
