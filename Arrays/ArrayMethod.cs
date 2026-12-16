@@ -12,23 +12,52 @@ namespace Arrays
 
             //Sort
             Array.Sort(num);
-            Console.WriteLine("After Sortint the Array");
+            Console.Write("After Sortint the Array: ");
             print(num);
 
             //reverse
             Array.Reverse(num);
-            Console.WriteLine("After Reversing the Array");
+            Console.Write("After Reversing the Array: ");
             print(num);
 
+            //Index of
+            int index = Array.IndexOf(num, 8);
+            Console.WriteLine("Index of 8 is: " + index);
 
+            //exists 
+            bool exists = Array.Exists(num, x => x == 6);
+            Console.WriteLine("Is 6 Exist :  " + exists);
 
+            //Find
+            int Found = Array.Find(num, x => x > 6);
+            Console.WriteLine("Find Greater Then 6: " + Found);
+
+            //FindAll
+            int[] founAll = Array.FindAll(num, x => x > 4);
+            Console.Write("Find All Of Greator then 4: ");
+            print(founAll);
+
+            //copy
+            int[] copyArr = new int[num.Length];
+            Array.Copy(num, copyArr, num.Length);
+            Console.Write("Copy arr:");
+            print(copyArr);
+
+            //Clear
+            Array.Clear(copyArr, 0, copyArr.Length);
+            Console.Write("After Clear Method: ");
+            print(copyArr);
+
+            //Resize
+
+            //foreach
 
 
             void print(int[] arr)
             {
                 for (int i = 0; i < arr.Length; i++)
                 {
-                    Console.WriteLine(arr[i]);
+                    Console.Write(arr[i] + ", ");
                 }
                 Console.WriteLine();
 
