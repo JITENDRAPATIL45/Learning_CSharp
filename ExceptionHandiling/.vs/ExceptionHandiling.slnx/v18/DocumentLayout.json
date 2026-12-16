@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Learning_CSharp\\ExceptionHandiling\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA64B80-2035-4FB8-B9C6-EBB95D6D8F6A}|ExceptionHandiling.csproj|f:\\learning_csharp\\exceptionhandiling\\exceptionhandiling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA64B80-2035-4FB8-B9C6-EBB95D6D8F6A}|ExceptionHandiling.csproj|solutionrelative:exceptionhandiling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA64B80-2035-4FB8-B9C6-EBB95D6D8F6A}|ExceptionHandiling.csproj|f:\\learning_csharp\\exceptionhandiling\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA64B80-2035-4FB8-B9C6-EBB95D6D8F6A}|ExceptionHandiling.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExceptionHandiling.cs",
+              "DocumentMoniker": "F:\\Learning_CSharp\\ExceptionHandiling\\ExceptionHandiling.cs",
+              "RelativeDocumentMoniker": "ExceptionHandiling.cs",
+              "ToolTip": "F:\\Learning_CSharp\\ExceptionHandiling\\ExceptionHandiling.cs",
+              "RelativeToolTip": "ExceptionHandiling.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T08:39:09.842Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Learning_CSharp\\ExceptionHandiling\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "F:\\Learning_CSharp\\ExceptionHandiling\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T08:36:14.081Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

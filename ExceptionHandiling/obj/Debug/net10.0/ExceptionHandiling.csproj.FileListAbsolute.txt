@@ -1,0 +1,17 @@
+F:\Learning_CSharp\ExceptionHandiling\bin\Debug\net10.0\ExceptionHandiling.exe
+F:\Learning_CSharp\ExceptionHandiling\bin\Debug\net10.0\ExceptionHandiling.deps.json
+F:\Learning_CSharp\ExceptionHandiling\bin\Debug\net10.0\ExceptionHandiling.runtimeconfig.json
+F:\Learning_CSharp\ExceptionHandiling\bin\Debug\net10.0\ExceptionHandiling.runtimeconfig.dev.json
+F:\Learning_CSharp\ExceptionHandiling\bin\Debug\net10.0\ExceptionHandiling.dll
+F:\Learning_CSharp\ExceptionHandiling\bin\Debug\net10.0\ExceptionHandiling.pdb
+F:\Learning_CSharp\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.GeneratedMSBuildEditorConfig.editorconfig
+F:\Learning_CSharp\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.AssemblyInfoInputs.cache
+F:\Learning_CSharp\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.AssemblyInfo.cs
+F:\Learning_CSharp\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.csproj.CoreCompileInputs.cache
+F:\Learning_CSharp\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.sourcelink.json
+F:\Learning_CSharp\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.dll
+F:\Learning_CSharp\ExceptionHandiling\obj\Debug\net10.0\refint\ExceptionHandiling.dll
+F:\Learning_CSharp\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.pdb
+F:\Learning_CSharp\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.genruntimeconfig.cache
+F:\Learning_CSharp\ExceptionHandiling\obj\Debug\net10.0\ref\ExceptionHandiling.dll
+F:\Learning_CSharp\ExceptionHandiling\obj\Debug\net10.0\Exceptio.8FD114DE.Up2Date

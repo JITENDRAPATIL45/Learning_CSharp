@@ -49,6 +49,9 @@ namespace Arrays
             print(copyArr);
 
             //Resize
+            Array.Resize(ref num, 7);
+            Console.Write("After Resize : ");
+            print(num);
 
             //foreach
 
