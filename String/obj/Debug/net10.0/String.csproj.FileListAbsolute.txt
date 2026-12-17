@@ -1,0 +1,17 @@
+F:\Learning_CSharp\String\bin\Debug\net10.0\String.exe
+F:\Learning_CSharp\String\bin\Debug\net10.0\String.deps.json
+F:\Learning_CSharp\String\bin\Debug\net10.0\String.runtimeconfig.json
+F:\Learning_CSharp\String\bin\Debug\net10.0\String.runtimeconfig.dev.json
+F:\Learning_CSharp\String\bin\Debug\net10.0\String.dll
+F:\Learning_CSharp\String\bin\Debug\net10.0\String.pdb
+F:\Learning_CSharp\String\obj\Debug\net10.0\String.GeneratedMSBuildEditorConfig.editorconfig
+F:\Learning_CSharp\String\obj\Debug\net10.0\String.AssemblyInfoInputs.cache
+F:\Learning_CSharp\String\obj\Debug\net10.0\String.AssemblyInfo.cs
+F:\Learning_CSharp\String\obj\Debug\net10.0\String.csproj.CoreCompileInputs.cache
+F:\Learning_CSharp\String\obj\Debug\net10.0\String.sourcelink.json
+F:\Learning_CSharp\String\obj\Debug\net10.0\String.dll
+F:\Learning_CSharp\String\obj\Debug\net10.0\refint\String.dll
+F:\Learning_CSharp\String\obj\Debug\net10.0\String.pdb
+F:\Learning_CSharp\String\obj\Debug\net10.0\String.genruntimeconfig.cache
+F:\Learning_CSharp\String\obj\Debug\net10.0\ref\String.dll
+F:\Learning_CSharp\String\obj\Debug\net10.0\String.csproj.Up2Date

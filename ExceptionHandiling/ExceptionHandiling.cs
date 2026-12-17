@@ -6,7 +6,7 @@ namespace ExceptionHandiling
 {
     public class InvalidAgeException : Exception
     {
-        public InvalidAgeException(String message) : base(message)
+        public InvalidAgeException(string message) : base(message)
         {
         }
     }
@@ -16,6 +16,7 @@ namespace ExceptionHandiling
         public static void Main(string[] args)
         {
             Console.WriteLine("Exception Handeling: ");
+            Console.WriteLine();
 
             try
             {
@@ -30,7 +31,7 @@ namespace ExceptionHandiling
             }
             finally
             {
-                Console.WriteLine("Finally Executed anyway. ");
+                Console.WriteLine("Finally block Executed anyway. ");
             }
 
             Console.WriteLine();
@@ -43,11 +44,10 @@ namespace ExceptionHandiling
             catch(IndexOutOfRangeException Ex)
             {
                 Console.WriteLine("Error: " + Ex.Message);
-
             }
             catch (Exception)
             {
-                Console.WriteLine("Genral error");
+                Console.WriteLine("General error");
             }
 
             try

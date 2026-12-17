@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "F:\\Learning_CSharp\\ExceptionHandiling\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2EA64B80-2035-4FB8-B9C6-EBB95D6D8F6A}|ExceptionHandiling.csproj|f:\\learning_csharp\\exceptionhandiling\\exceptionhandiling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EA64B80-2035-4FB8-B9C6-EBB95D6D8F6A}|ExceptionHandiling.csproj|solutionrelative:exceptionhandiling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{68114088-C147-AFAF-1D00-3E077F920E3C}|ExceptionHandiling.csproj|f:\\learning_csharp\\exceptionhandiling\\exceptionhandilingexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68114088-C147-AFAF-1D00-3E077F920E3C}|ExceptionHandiling.csproj|solutionrelative:exceptionhandilingexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2EA64B80-2035-4FB8-B9C6-EBB95D6D8F6A}|ExceptionHandiling.csproj|f:\\learning_csharp\\exceptionhandiling\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EA64B80-2035-4FB8-B9C6-EBB95D6D8F6A}|ExceptionHandiling.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{68114088-C147-AFAF-1D00-3E077F920E3C}|ExceptionHandiling.csproj|f:\\learning_csharp\\exceptionhandiling\\exceptionhandiling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68114088-C147-AFAF-1D00-3E077F920E3C}|ExceptionHandiling.csproj|solutionrelative:exceptionhandiling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68114088-C147-AFAF-1D00-3E077F920E3C}|ExceptionHandiling.csproj|f:\\learning_csharp\\exceptionhandiling\\exceptionhandiling.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{68114088-C147-AFAF-1D00-3E077F920E3C}|ExceptionHandiling.csproj|solutionrelative:exceptionhandiling.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,33 +22,46 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExceptionHandiling",
+              "DocumentMoniker": "F:\\Learning_CSharp\\ExceptionHandiling\\ExceptionHandiling.csproj",
+              "RelativeDocumentMoniker": "ExceptionHandiling.csproj",
+              "ToolTip": "F:\\Learning_CSharp\\ExceptionHandiling\\ExceptionHandiling.csproj",
+              "RelativeToolTip": "ExceptionHandiling.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-16T14:10:09.586Z",
+              "EditorCaption": "",
+              "OwnerCaption": "ExceptionHandiling"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ExceptionHandiling.cs",
-              "DocumentMoniker": "F:\\Learning_CSharp\\ExceptionHandiling\\ExceptionHandiling.cs",
-              "RelativeDocumentMoniker": "ExceptionHandiling.cs",
-              "ToolTip": "F:\\Learning_CSharp\\ExceptionHandiling\\ExceptionHandiling.cs",
-              "RelativeToolTip": "ExceptionHandiling.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Title": "ExceptionHandilingExample.cs",
+              "DocumentMoniker": "F:\\Learning_CSharp\\ExceptionHandiling\\ExceptionHandilingExample.cs",
+              "RelativeDocumentMoniker": "ExceptionHandilingExample.cs",
+              "ToolTip": "F:\\Learning_CSharp\\ExceptionHandiling\\ExceptionHandilingExample.cs",
+              "RelativeToolTip": "ExceptionHandilingExample.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwCQAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T08:39:09.842Z",
+              "WhenOpened": "2026-12-16T14:00:36.411Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "F:\\Learning_CSharp\\ExceptionHandiling\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "F:\\Learning_CSharp\\ExceptionHandiling\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "ExceptionHandiling.cs",
+              "DocumentMoniker": "F:\\Learning_CSharp\\ExceptionHandiling\\ExceptionHandiling.cs",
+              "RelativeDocumentMoniker": "ExceptionHandiling.cs",
+              "ToolTip": "F:\\Learning_CSharp\\ExceptionHandiling\\ExceptionHandiling.cs",
+              "RelativeToolTip": "ExceptionHandiling.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAABIAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T08:36:14.081Z",
+              "WhenOpened": "2026-12-16T08:39:09.842Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
