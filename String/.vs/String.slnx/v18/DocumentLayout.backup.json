@@ -34,7 +34,6 @@
               "RelativeToolTip": "String.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-17T15:20:36.6Z",
-              "EditorCaption": "",
               "OwnerCaption": "String"
             },
             {
@@ -43,9 +42,9 @@
               "Title": "StringBuilderExample.cs",
               "DocumentMoniker": "F:\\Learning_CSharp\\String\\StringBuilderExample.cs",
               "RelativeDocumentMoniker": "StringBuilderExample.cs",
-              "ToolTip": "F:\\Learning_CSharp\\String\\StringBuilderExample.cs",
-              "RelativeToolTip": "StringBuilderExample.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "ToolTip": "F:\\Learning_CSharp\\String\\StringBuilderExample.cs*",
+              "RelativeToolTip": "StringBuilderExample.cs*",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCIAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T09:28:32.419Z",
               "EditorCaption": "",
@@ -62,7 +61,6 @@
               "ViewState": "AgIAABkAAAAAAAAAAAAQwCkAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T14:29:03.838Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
