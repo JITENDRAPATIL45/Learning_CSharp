@@ -54,7 +54,8 @@ namespace Arrays
             print(num);
 
             //foreach
-
+            Console.Write("Printed using ForEach method: ");
+            Array.ForEach(num, x => Console.Write(x));
 
             void print(int[] arr)
             {
@@ -63,10 +64,7 @@ namespace Arrays
                     Console.Write(arr[i] + ", ");
                 }
                 Console.WriteLine();
-
             }
         }
-
     }
-    
 }
