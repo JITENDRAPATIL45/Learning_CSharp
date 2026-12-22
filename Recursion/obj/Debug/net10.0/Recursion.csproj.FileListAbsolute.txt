@@ -1,0 +1,17 @@
+F:\Learning_CSharp\Recursion\bin\Debug\net10.0\Recursion.exe
+F:\Learning_CSharp\Recursion\bin\Debug\net10.0\Recursion.deps.json
+F:\Learning_CSharp\Recursion\bin\Debug\net10.0\Recursion.runtimeconfig.json
+F:\Learning_CSharp\Recursion\bin\Debug\net10.0\Recursion.runtimeconfig.dev.json
+F:\Learning_CSharp\Recursion\bin\Debug\net10.0\Recursion.dll
+F:\Learning_CSharp\Recursion\bin\Debug\net10.0\Recursion.pdb
+F:\Learning_CSharp\Recursion\obj\Debug\net10.0\Recursion.GeneratedMSBuildEditorConfig.editorconfig
+F:\Learning_CSharp\Recursion\obj\Debug\net10.0\Recursion.AssemblyInfoInputs.cache
+F:\Learning_CSharp\Recursion\obj\Debug\net10.0\Recursion.AssemblyInfo.cs
+F:\Learning_CSharp\Recursion\obj\Debug\net10.0\Recursion.csproj.CoreCompileInputs.cache
+F:\Learning_CSharp\Recursion\obj\Debug\net10.0\Recursion.sourcelink.json
+F:\Learning_CSharp\Recursion\obj\Debug\net10.0\Recursion.dll
+F:\Learning_CSharp\Recursion\obj\Debug\net10.0\refint\Recursion.dll
+F:\Learning_CSharp\Recursion\obj\Debug\net10.0\Recursion.pdb
+F:\Learning_CSharp\Recursion\obj\Debug\net10.0\Recursion.genruntimeconfig.cache
+F:\Learning_CSharp\Recursion\obj\Debug\net10.0\ref\Recursion.dll
+F:\Learning_CSharp\Recursion\obj\Debug\net10.0\Recursion.csproj.Up2Date

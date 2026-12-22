@@ -1,0 +1,17 @@
+F:\Learning_CSharp\collections\bin\Debug\net10.0\collections.exe
+F:\Learning_CSharp\collections\bin\Debug\net10.0\collections.deps.json
+F:\Learning_CSharp\collections\bin\Debug\net10.0\collections.runtimeconfig.json
+F:\Learning_CSharp\collections\bin\Debug\net10.0\collections.runtimeconfig.dev.json
+F:\Learning_CSharp\collections\bin\Debug\net10.0\collections.dll
+F:\Learning_CSharp\collections\bin\Debug\net10.0\collections.pdb
+F:\Learning_CSharp\collections\obj\Debug\net10.0\collections.GeneratedMSBuildEditorConfig.editorconfig
+F:\Learning_CSharp\collections\obj\Debug\net10.0\collections.AssemblyInfoInputs.cache
+F:\Learning_CSharp\collections\obj\Debug\net10.0\collections.AssemblyInfo.cs
+F:\Learning_CSharp\collections\obj\Debug\net10.0\collections.csproj.CoreCompileInputs.cache
+F:\Learning_CSharp\collections\obj\Debug\net10.0\collections.sourcelink.json
+F:\Learning_CSharp\collections\obj\Debug\net10.0\collections.dll
+F:\Learning_CSharp\collections\obj\Debug\net10.0\refint\collections.dll
+F:\Learning_CSharp\collections\obj\Debug\net10.0\collections.pdb
+F:\Learning_CSharp\collections\obj\Debug\net10.0\collections.genruntimeconfig.cache
+F:\Learning_CSharp\collections\obj\Debug\net10.0\ref\collections.dll
+F:\Learning_CSharp\collections\obj\Debug\net10.0\collecti.2A54993D.Up2Date
