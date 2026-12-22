@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ExceptionHandiling")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b261c794137856e9838bbbeee4acd0d22a9c913")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad3448ec031f1942bcbc43fa2e0e64abb431a1b3")]
 [assembly: System.Reflection.AssemblyProductAttribute("ExceptionHandiling")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ExceptionHandiling")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
