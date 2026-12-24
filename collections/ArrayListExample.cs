@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Reflection.PortableExecutable;
 using System.Text;
 
 namespace collections
@@ -19,7 +20,7 @@ namespace collections
             list.Add(true);
             list.AddRange(new object[] { "Kundan", 18, false, 18 });
 
-            foreach(var i in list)
+            foreach (var i in list)
             {
                 Console.WriteLine(i);
             }

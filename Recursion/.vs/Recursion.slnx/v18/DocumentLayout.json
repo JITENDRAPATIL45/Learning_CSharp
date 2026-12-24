@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "F:\\Learning_CSharp\\Recursion\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9032C71A-A3DE-43C9-A2D2-67D37A6BC722}|Recursion.csproj|f:\\learning_csharp\\recursion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9032C71A-A3DE-43C9-A2D2-67D37A6BC722}|Recursion.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CD782E1F-63B8-BB88-7642-1F306F38FFA1}|Recursion.csproj|f:\\learning_csharp\\recursion\\factoreal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD782E1F-63B8-BB88-7642-1F306F38FFA1}|Recursion.csproj|solutionrelative:factoreal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD782E1F-63B8-BB88-7642-1F306F38FFA1}|Recursion.csproj|f:\\learning_csharp\\recursion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD782E1F-63B8-BB88-7642-1F306F38FFA1}|Recursion.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD782E1F-63B8-BB88-7642-1F306F38FFA1}|Recursion.csproj|f:\\learning_csharp\\recursion\\recursion.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{CD782E1F-63B8-BB88-7642-1F306F38FFA1}|Recursion.csproj|solutionrelative:recursion.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,17 +22,44 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Recursion",
+              "DocumentMoniker": "F:\\Learning_CSharp\\Recursion\\Recursion.csproj",
+              "RelativeDocumentMoniker": "Recursion.csproj",
+              "ToolTip": "F:\\Learning_CSharp\\Recursion\\Recursion.csproj",
+              "RelativeToolTip": "Recursion.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-24T07:49:17.759Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Recursion"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Factoreal.cs",
+              "DocumentMoniker": "F:\\Learning_CSharp\\Recursion\\Factoreal.cs",
+              "RelativeDocumentMoniker": "Factoreal.cs",
+              "ToolTip": "F:\\Learning_CSharp\\Recursion\\Factoreal.cs",
+              "RelativeToolTip": "Factoreal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T15:00:14.17Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\Learning_CSharp\\Recursion\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "F:\\Learning_CSharp\\Recursion\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAwBQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T09:06:51.046Z",
               "EditorCaption": "",

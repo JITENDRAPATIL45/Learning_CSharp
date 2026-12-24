@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "F:\\Learning_CSharp\\collections\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D833F978-B51A-4D54-BDF9-2ADD2DB28439}|collections.csproj|f:\\learning_csharp\\collections\\arraylistexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D833F978-B51A-4D54-BDF9-2ADD2DB28439}|collections.csproj|solutionrelative:arraylistexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DC5BC157-98E3-DCAD-7E6B-53451AC64964}|collections.csproj|f:\\learning_csharp\\collections\\collections.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{DC5BC157-98E3-DCAD-7E6B-53451AC64964}|collections.csproj|solutionrelative:collections.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D833F978-B51A-4D54-BDF9-2ADD2DB28439}|collections.csproj|f:\\learning_csharp\\collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D833F978-B51A-4D54-BDF9-2ADD2DB28439}|collections.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DC5BC157-98E3-DCAD-7E6B-53451AC64964}|collections.csproj|f:\\learning_csharp\\collections\\arraylistexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC5BC157-98E3-DCAD-7E6B-53451AC64964}|collections.csproj|solutionrelative:arraylistexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC5BC157-98E3-DCAD-7E6B-53451AC64964}|collections.csproj|f:\\learning_csharp\\collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC5BC157-98E3-DCAD-7E6B-53451AC64964}|collections.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC5BC157-98E3-DCAD-7E6B-53451AC64964}|collections.csproj|f:\\learning_csharp\\collections\\hashtableexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC5BC157-98E3-DCAD-7E6B-53451AC64964}|collections.csproj|solutionrelative:hashtableexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,12 +31,39 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "collections",
+              "DocumentMoniker": "F:\\Learning_CSharp\\collections\\collections.csproj",
+              "RelativeDocumentMoniker": "collections.csproj",
+              "ToolTip": "F:\\Learning_CSharp\\collections\\collections.csproj",
+              "RelativeToolTip": "collections.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-24T09:58:46.217Z",
+              "EditorCaption": "",
+              "OwnerCaption": "collections"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HashtableExample.cs",
+              "DocumentMoniker": "F:\\Learning_CSharp\\collections\\HashtableExample.cs",
+              "RelativeDocumentMoniker": "HashtableExample.cs",
+              "ToolTip": "F:\\Learning_CSharp\\collections\\HashtableExample.cs",
+              "RelativeToolTip": "HashtableExample.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T09:43:45.224Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "ArrayListExample.cs",
               "DocumentMoniker": "F:\\Learning_CSharp\\collections\\ArrayListExample.cs",
               "RelativeDocumentMoniker": "ArrayListExample.cs",
-              "ToolTip": "F:\\Learning_CSharp\\collections\\ArrayListExample.cs*",
-              "RelativeToolTip": "ArrayListExample.cs*",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAANAAAAAAAAAA==",
+              "ToolTip": "F:\\Learning_CSharp\\collections\\ArrayListExample.cs",
+              "RelativeToolTip": "ArrayListExample.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAACMAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T09:28:55.918Z",
               "EditorCaption": "",
@@ -36,7 +71,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\Learning_CSharp\\collections\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
