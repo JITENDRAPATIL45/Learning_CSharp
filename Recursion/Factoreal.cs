@@ -14,7 +14,6 @@ namespace Recursion
             }
             return n * fact(n - 1);
         }
-
         public static void Main(string[] arge)
         {
             Factoreal f = new Factoreal();

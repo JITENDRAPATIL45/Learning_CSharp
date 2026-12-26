@@ -34,7 +34,6 @@
               "RelativeToolTip": "Recursion.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-24T07:49:17.759Z",
-              "EditorCaption": "",
               "OwnerCaption": "Recursion"
             },
             {
@@ -43,9 +42,9 @@
               "Title": "Factoreal.cs",
               "DocumentMoniker": "F:\\Learning_CSharp\\Recursion\\Factoreal.cs",
               "RelativeDocumentMoniker": "Factoreal.cs",
-              "ToolTip": "F:\\Learning_CSharp\\Recursion\\Factoreal.cs*",
-              "RelativeToolTip": "Factoreal.cs*",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAyAAAAAAAAAA==",
+              "ToolTip": "F:\\Learning_CSharp\\Recursion\\Factoreal.cs",
+              "RelativeToolTip": "Factoreal.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAxwAgAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-23T15:00:14.17Z",
               "EditorCaption": "",
@@ -62,7 +61,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T09:06:51.046Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
