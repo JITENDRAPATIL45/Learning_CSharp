@@ -1,0 +1,17 @@
+F:\Learning_CSharp\Generic Collection\bin\Debug\net10.0\Generic Collection.exe
+F:\Learning_CSharp\Generic Collection\bin\Debug\net10.0\Generic Collection.deps.json
+F:\Learning_CSharp\Generic Collection\bin\Debug\net10.0\Generic Collection.runtimeconfig.json
+F:\Learning_CSharp\Generic Collection\bin\Debug\net10.0\Generic Collection.runtimeconfig.dev.json
+F:\Learning_CSharp\Generic Collection\bin\Debug\net10.0\Generic Collection.dll
+F:\Learning_CSharp\Generic Collection\bin\Debug\net10.0\Generic Collection.pdb
+F:\Learning_CSharp\Generic Collection\obj\Debug\net10.0\Generic Collection.GeneratedMSBuildEditorConfig.editorconfig
+F:\Learning_CSharp\Generic Collection\obj\Debug\net10.0\Generic Collection.AssemblyInfoInputs.cache
+F:\Learning_CSharp\Generic Collection\obj\Debug\net10.0\Generic Collection.AssemblyInfo.cs
+F:\Learning_CSharp\Generic Collection\obj\Debug\net10.0\Generic Collection.csproj.CoreCompileInputs.cache
+F:\Learning_CSharp\Generic Collection\obj\Debug\net10.0\Generic Collection.sourcelink.json
+F:\Learning_CSharp\Generic Collection\obj\Debug\net10.0\Generic Collection.dll
+F:\Learning_CSharp\Generic Collection\obj\Debug\net10.0\refint\Generic Collection.dll
+F:\Learning_CSharp\Generic Collection\obj\Debug\net10.0\Generic Collection.pdb
+F:\Learning_CSharp\Generic Collection\obj\Debug\net10.0\Generic Collection.genruntimeconfig.cache
+F:\Learning_CSharp\Generic Collection\obj\Debug\net10.0\ref\Generic Collection.dll
+F:\Learning_CSharp\Generic Collection\obj\Debug\net10.0\Generic .BB501AA8.Up2Date
