@@ -3,24 +3,32 @@
   "WorkspaceRootPath": "F:\\Learning_CSharp\\Generic Collection\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9B6FDE3C-37A7-4713-BDB2-EE8CCFA5FC34}|Generic Collection.csproj|f:\\learning_csharp\\generic collection\\hashset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9B6FDE3C-37A7-4713-BDB2-EE8CCFA5FC34}|Generic Collection.csproj|solutionrelative:hashset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B73F36AC-9122-0FCD-B055-90A055954DBA}|Generic Collection.csproj|f:\\learning_csharp\\generic collection\\linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B73F36AC-9122-0FCD-B055-90A055954DBA}|Generic Collection.csproj|solutionrelative:linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B6FDE3C-37A7-4713-BDB2-EE8CCFA5FC34}|Generic Collection.csproj|f:\\learning_csharp\\generic collection\\generic collection.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
-      "RelativeMoniker": "D:0:0:{9B6FDE3C-37A7-4713-BDB2-EE8CCFA5FC34}|Generic Collection.csproj|solutionrelative:generic collection.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+      "AbsoluteMoniker": "D:0:0:{B73F36AC-9122-0FCD-B055-90A055954DBA}|Generic Collection.csproj|f:\\learning_csharp\\generic collection\\generic collection.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{B73F36AC-9122-0FCD-B055-90A055954DBA}|Generic Collection.csproj|solutionrelative:generic collection.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B6FDE3C-37A7-4713-BDB2-EE8CCFA5FC34}|Generic Collection.csproj|f:\\learning_csharp\\generic collection\\stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9B6FDE3C-37A7-4713-BDB2-EE8CCFA5FC34}|Generic Collection.csproj|solutionrelative:stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B73F36AC-9122-0FCD-B055-90A055954DBA}|Generic Collection.csproj|f:\\learning_csharp\\generic collection\\allcollections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B73F36AC-9122-0FCD-B055-90A055954DBA}|Generic Collection.csproj|solutionrelative:allcollections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B6FDE3C-37A7-4713-BDB2-EE8CCFA5FC34}|Generic Collection.csproj|f:\\learning_csharp\\generic collection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9B6FDE3C-37A7-4713-BDB2-EE8CCFA5FC34}|Generic Collection.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B73F36AC-9122-0FCD-B055-90A055954DBA}|Generic Collection.csproj|f:\\learning_csharp\\generic collection\\stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B73F36AC-9122-0FCD-B055-90A055954DBA}|Generic Collection.csproj|solutionrelative:stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B6FDE3C-37A7-4713-BDB2-EE8CCFA5FC34}|Generic Collection.csproj|f:\\learning_csharp\\generic collection\\dictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9B6FDE3C-37A7-4713-BDB2-EE8CCFA5FC34}|Generic Collection.csproj|solutionrelative:dictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B73F36AC-9122-0FCD-B055-90A055954DBA}|Generic Collection.csproj|f:\\learning_csharp\\generic collection\\hashset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B73F36AC-9122-0FCD-B055-90A055954DBA}|Generic Collection.csproj|solutionrelative:hashset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B73F36AC-9122-0FCD-B055-90A055954DBA}|Generic Collection.csproj|f:\\learning_csharp\\generic collection\\dictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B73F36AC-9122-0FCD-B055-90A055954DBA}|Generic Collection.csproj|solutionrelative:dictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B73F36AC-9122-0FCD-B055-90A055954DBA}|Generic Collection.csproj|f:\\learning_csharp\\generic collection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B73F36AC-9122-0FCD-B055-90A055954DBA}|Generic Collection.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,22 +38,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "HashSet.cs",
-              "DocumentMoniker": "F:\\Learning_CSharp\\Generic Collection\\HashSet.cs",
-              "RelativeDocumentMoniker": "HashSet.cs",
-              "ToolTip": "F:\\Learning_CSharp\\Generic Collection\\HashSet.cs*",
-              "RelativeToolTip": "HashSet.cs*",
-              "ViewState": "AgIAABYAAAAAAAAAAAAQwBQAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-28T09:24:49.657Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -55,19 +49,61 @@
               "ToolTip": "F:\\Learning_CSharp\\Generic Collection\\Generic Collection.csproj",
               "RelativeToolTip": "Generic Collection.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-28T09:22:44.925Z",
+              "WhenOpened": "2026-12-29T09:24:18.947Z",
               "EditorCaption": "",
               "OwnerCaption": "Generic Collection"
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LinkedList.cs",
+              "DocumentMoniker": "F:\\Learning_CSharp\\Generic Collection\\LinkedList.cs",
+              "RelativeDocumentMoniker": "LinkedList.cs",
+              "ToolTip": "F:\\Learning_CSharp\\Generic Collection\\LinkedList.cs*",
+              "RelativeToolTip": "LinkedList.cs*",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAUwFAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T08:30:12.13Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "AllCollections.cs",
+              "DocumentMoniker": "F:\\Learning_CSharp\\Generic Collection\\AllCollections.cs",
+              "RelativeDocumentMoniker": "AllCollections.cs",
+              "ToolTip": "F:\\Learning_CSharp\\Generic Collection\\AllCollections.cs",
+              "RelativeToolTip": "AllCollections.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T07:58:00.682Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HashSet.cs",
+              "DocumentMoniker": "F:\\Learning_CSharp\\Generic Collection\\HashSet.cs",
+              "RelativeDocumentMoniker": "HashSet.cs",
+              "ToolTip": "F:\\Learning_CSharp\\Generic Collection\\HashSet.cs",
+              "RelativeToolTip": "HashSet.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T09:24:49.657Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Stack.cs",
               "DocumentMoniker": "F:\\Learning_CSharp\\Generic Collection\\Stack.cs",
               "RelativeDocumentMoniker": "Stack.cs",
               "ToolTip": "F:\\Learning_CSharp\\Generic Collection\\Stack.cs",
               "RelativeToolTip": "Stack.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBkAAAA5AAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-28T09:15:56.731Z",
               "EditorCaption": "",
@@ -75,7 +111,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Dictionary.cs",
               "DocumentMoniker": "F:\\Learning_CSharp\\Generic Collection\\Dictionary.cs",
               "RelativeDocumentMoniker": "Dictionary.cs",
@@ -84,12 +120,11 @@
               "ViewState": "AgIAAAoAAAAAAAAAAAAQwBUAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-28T09:03:08.329Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\Learning_CSharp\\Generic Collection\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -98,7 +133,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-28T08:59:05.318Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]

@@ -6,7 +6,7 @@
     <RootNamespace>Generic_Collection</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <StartupObject>Generic_Collection.HashSet</StartupObject>
+    <StartupObject>Generic_Collection.LinkedList</StartupObject>
   </PropertyGroup>
 
 </Project>
