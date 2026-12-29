@@ -61,7 +61,6 @@ namespace Generic_Collection
             if(temp.Next == null)
             {
                 Console.WriteLine("Value not found");
-
             }
             else
             {
@@ -99,7 +98,7 @@ namespace Generic_Collection
 
             Console.WriteLine();
 
-            llist.Delete(200);
+            llist.Delete(5);
             llist.display();
 
         }
