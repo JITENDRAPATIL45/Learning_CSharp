@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Learning_CSharp\\Multithreading\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|f:\\learning_csharp\\multithreading\\multithreadingexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|solutionrelative:multithreadingexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|f:\\learning_csharp\\multithreading\\multithreading.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|solutionrelative:multithreading.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|f:\\learning_csharp\\multithreading\\threadexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|solutionrelative:threadexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|f:\\learning_csharp\\multithreading\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Multithreading",
+              "DocumentMoniker": "F:\\Learning_CSharp\\Multithreading\\Multithreading.csproj",
+              "RelativeDocumentMoniker": "Multithreading.csproj",
+              "ToolTip": "F:\\Learning_CSharp\\Multithreading\\Multithreading.csproj",
+              "RelativeToolTip": "Multithreading.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-30T08:58:18.803Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Multithreading"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ThreadExample.cs",
+              "DocumentMoniker": "F:\\Learning_CSharp\\Multithreading\\ThreadExample.cs",
+              "RelativeDocumentMoniker": "ThreadExample.cs",
+              "ToolTip": "F:\\Learning_CSharp\\Multithreading\\ThreadExample.cs",
+              "RelativeToolTip": "ThreadExample.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T08:51:12.425Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MultiThreadingExample.cs",
+              "DocumentMoniker": "F:\\Learning_CSharp\\Multithreading\\MultiThreadingExample.cs",
+              "RelativeDocumentMoniker": "MultiThreadingExample.cs",
+              "ToolTip": "F:\\Learning_CSharp\\Multithreading\\MultiThreadingExample.cs*",
+              "RelativeToolTip": "MultiThreadingExample.cs*",
+              "ViewState": "AgIAACQAAAAAAAAAAAAkwDUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T08:36:26.341Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Learning_CSharp\\Multithreading\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "F:\\Learning_CSharp\\Multithreading\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T08:35:07.017Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

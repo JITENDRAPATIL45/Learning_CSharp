@@ -1,0 +1,17 @@
+F:\Learning_CSharp\Multithreading\obj\Debug\net10.0\Multithreading.GeneratedMSBuildEditorConfig.editorconfig
+F:\Learning_CSharp\Multithreading\obj\Debug\net10.0\Multithreading.AssemblyInfoInputs.cache
+F:\Learning_CSharp\Multithreading\obj\Debug\net10.0\Multithreading.AssemblyInfo.cs
+F:\Learning_CSharp\Multithreading\obj\Debug\net10.0\Multithreading.csproj.CoreCompileInputs.cache
+F:\Learning_CSharp\Multithreading\obj\Debug\net10.0\Multithreading.sourcelink.json
+F:\Learning_CSharp\Multithreading\bin\Debug\net10.0\Multithreading.exe
+F:\Learning_CSharp\Multithreading\bin\Debug\net10.0\Multithreading.deps.json
+F:\Learning_CSharp\Multithreading\bin\Debug\net10.0\Multithreading.runtimeconfig.json
+F:\Learning_CSharp\Multithreading\bin\Debug\net10.0\Multithreading.runtimeconfig.dev.json
+F:\Learning_CSharp\Multithreading\bin\Debug\net10.0\Multithreading.dll
+F:\Learning_CSharp\Multithreading\bin\Debug\net10.0\Multithreading.pdb
+F:\Learning_CSharp\Multithreading\obj\Debug\net10.0\Multithreading.dll
+F:\Learning_CSharp\Multithreading\obj\Debug\net10.0\refint\Multithreading.dll
+F:\Learning_CSharp\Multithreading\obj\Debug\net10.0\Multithreading.pdb
+F:\Learning_CSharp\Multithreading\obj\Debug\net10.0\Multithreading.genruntimeconfig.cache
+F:\Learning_CSharp\Multithreading\obj\Debug\net10.0\ref\Multithreading.dll
+F:\Learning_CSharp\Multithreading\obj\Debug\net10.0\Multithr.B28BD308.Up2Date

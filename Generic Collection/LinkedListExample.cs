@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using static Generic_Collection.LinkedList;
 
 namespace Generic_Collection
 {
@@ -46,24 +47,23 @@ namespace Generic_Collection
 
         public void Delete(int key)
         {
-            if(Head == null)
+            if (Head == null)
             {
-                Console.WriteLine("List empty! ");
+                Console.WriteLine("List is empty");
                 return;
             }
             Node temp = Head;
-
-            while(temp.Next != null && temp.Data != key)
+            while (temp.Next != null && temp.Data != key)
             {
                 temp = temp.Next;
             }
 
-            if(temp.Next == null)
+            if (temp.Next == null)
             {
-                
-                Console.WriteLine("Value is not avalable");
+                Console.WriteLine("Value not found");
             }
-            else{
+            else
+            {
                 temp.Next = temp.Next.Next;
             }
         }
@@ -71,11 +71,11 @@ namespace Generic_Collection
         public void Display()
         {
             Node temp = Head;
-            do
+            while (temp.Next != null)
             {
                 Console.Write(temp.Data + " --> ");
                 temp = temp.Next;
-            } while (temp.Next != null);
+            } 
 
             Console.WriteLine("null");
         }
