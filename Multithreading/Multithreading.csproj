@@ -5,7 +5,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <StartupObject>Multithreading.MultiThreadingExample</StartupObject>
+    <StartupObject>Multithreading.ThreadPool</StartupObject>
   </PropertyGroup>
 
 </Project>

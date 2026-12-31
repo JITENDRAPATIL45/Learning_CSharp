@@ -3,20 +3,24 @@
   "WorkspaceRootPath": "F:\\Learning_CSharp\\Multithreading\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|f:\\learning_csharp\\multithreading\\multithreadingexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|solutionrelative:multithreadingexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5A590645-F0B8-672D-E15A-C22C8A2E7124}|Multithreading.csproj|f:\\learning_csharp\\multithreading\\multithreading.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{5A590645-F0B8-672D-E15A-C22C8A2E7124}|Multithreading.csproj|solutionrelative:multithreading.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|f:\\learning_csharp\\multithreading\\multithreading.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
-      "RelativeMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|solutionrelative:multithreading.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+      "AbsoluteMoniker": "D:0:0:{5A590645-F0B8-672D-E15A-C22C8A2E7124}|Multithreading.csproj|f:\\learning_csharp\\multithreading\\threadpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A590645-F0B8-672D-E15A-C22C8A2E7124}|Multithreading.csproj|solutionrelative:threadpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|f:\\learning_csharp\\multithreading\\threadexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|solutionrelative:threadexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5A590645-F0B8-672D-E15A-C22C8A2E7124}|Multithreading.csproj|f:\\learning_csharp\\multithreading\\multithreadingexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A590645-F0B8-672D-E15A-C22C8A2E7124}|Multithreading.csproj|solutionrelative:multithreadingexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|f:\\learning_csharp\\multithreading\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D10D7A3F-D362-4081-A2EA-2ADB1231A0E4}|Multithreading.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5A590645-F0B8-672D-E15A-C22C8A2E7124}|Multithreading.csproj|f:\\learning_csharp\\multithreading\\threadexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A590645-F0B8-672D-E15A-C22C8A2E7124}|Multithreading.csproj|solutionrelative:threadexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A590645-F0B8-672D-E15A-C22C8A2E7124}|Multithreading.csproj|f:\\learning_csharp\\multithreading\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A590645-F0B8-672D-E15A-C22C8A2E7124}|Multithreading.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,11 +30,25 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "ThreadPool.cs",
+              "DocumentMoniker": "F:\\Learning_CSharp\\Multithreading\\ThreadPool.cs",
+              "RelativeDocumentMoniker": "ThreadPool.cs",
+              "ToolTip": "F:\\Learning_CSharp\\Multithreading\\ThreadPool.cs",
+              "RelativeToolTip": "ThreadPool.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T14:44:06.747Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Multithreading",
               "DocumentMoniker": "F:\\Learning_CSharp\\Multithreading\\Multithreading.csproj",
               "RelativeDocumentMoniker": "Multithreading.csproj",
@@ -43,7 +61,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "ThreadExample.cs",
               "DocumentMoniker": "F:\\Learning_CSharp\\Multithreading\\ThreadExample.cs",
               "RelativeDocumentMoniker": "ThreadExample.cs",
@@ -52,18 +70,17 @@
               "ViewState": "AgIAABAAAAAAAAAAAAAQwBUAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-30T08:51:12.425Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "MultiThreadingExample.cs",
               "DocumentMoniker": "F:\\Learning_CSharp\\Multithreading\\MultiThreadingExample.cs",
               "RelativeDocumentMoniker": "MultiThreadingExample.cs",
-              "ToolTip": "F:\\Learning_CSharp\\Multithreading\\MultiThreadingExample.cs*",
-              "RelativeToolTip": "MultiThreadingExample.cs*",
-              "ViewState": "AgIAACQAAAAAAAAAAAAkwDUAAAAdAAAAAAAAAA==",
+              "ToolTip": "F:\\Learning_CSharp\\Multithreading\\MultiThreadingExample.cs",
+              "RelativeToolTip": "MultiThreadingExample.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwBwAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-30T08:36:26.341Z",
               "EditorCaption": "",
@@ -71,7 +88,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\Learning_CSharp\\Multithreading\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -80,7 +97,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-30T08:35:07.017Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
