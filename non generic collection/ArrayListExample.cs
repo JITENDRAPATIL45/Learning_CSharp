@@ -13,7 +13,6 @@ namespace collections
             //creating arraylist
             ArrayList list = new ArrayList();
 
-
             //add element to arraylist
             list.Add("Jitu");
             list.Add(45);

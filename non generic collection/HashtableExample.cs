@@ -74,8 +74,6 @@ namespace collections
             Console.WriteLine();
 
 
-
-
             void print(Hashtable ht)
             {
                 foreach (DictionaryEntry item in ht)

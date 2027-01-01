@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "F:\\Learning_CSharp\\collections\\collections.csproj": {}
+    "F:\\Learning_CSharp\\non generic collection\\collections.csproj": {}
   },
   "projects": {
-    "F:\\Learning_CSharp\\collections\\collections.csproj": {
+    "F:\\Learning_CSharp\\non generic collection\\collections.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\Learning_CSharp\\collections\\collections.csproj",
+        "projectUniqueName": "F:\\Learning_CSharp\\non generic collection\\collections.csproj",
         "projectName": "collections",
-        "projectPath": "F:\\Learning_CSharp\\collections\\collections.csproj",
+        "projectPath": "F:\\Learning_CSharp\\non generic collection\\collections.csproj",
         "packagesPath": "C:\\Users\\Jitendra\\.nuget\\packages\\",
-        "outputPath": "F:\\Learning_CSharp\\collections\\obj\\",
+        "outputPath": "F:\\Learning_CSharp\\non generic collection\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
